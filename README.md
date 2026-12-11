@@ -1,7 +1,6 @@
 # verification-guided-ovd
 
-Reproducibility implementation of Cross-Modal Reasoning-Aware
-Test-Time Training (CRATTT) for robust open-vocabulary object detection.
+Reproducibility implementation of verification-gated test-time adaptation for robust open-vocabulary object detection under visual distribution shift.
 
 ## Research focus
 
