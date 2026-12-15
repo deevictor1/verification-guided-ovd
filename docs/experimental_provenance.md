@@ -4,7 +4,7 @@
 
 This document records the provenance of the experimental implementation and results presented in the associated research manuscript, *Verification-Gated Test-Time Adaptation for Robust Open-Vocabulary Object Detection*.
 
-The repository provides a curated reproduction of experiments originally developed and executed through research notebooks. It preserves the historical experimental configurations and implementation behaviour rather than silently introducing subsequent methodological changes.
+The repository provides research code and provenance record for experiments conducted for this study. It preserves the historical experimental configurations and implementation behaviour rather than silently introducing subsequent methodological changes.
 
 The principal adaptation experiment is identified in the original research notebooks as **Block 24e**.
 
@@ -140,7 +140,7 @@ The implementation used an episodic adaptation loop.
 
 A new AdamW optimiser was created for each image. Before each image, the LoRA B matrices were zeroed. The LoRA A matrices were not reinitialised and therefore retained their values across images.
 
-This describes the historical implementation faithfully. It should not be interpreted as a complete reset of all trainable adapter parameters.
+This describes the historical implementation faithfully. For each image, the optimizer was reinitialized and LoRA-B matrices were zeroed; LoRA-A matrices retained their learned values across images.
 
 ## 7. Corruption Reproducibility
 
@@ -170,7 +170,7 @@ The reported overall mean paired improvement was:
 
 These values reproduce the original notebook's statistical output.
 
-The observations are not fully independent because the same 200 source images appear across multiple corruption types and severity levels. The original pooled statistical analysis did not account for this repeated source-image structure.
+Each of the 200 source images was evaluated in 12 corruption conditions. The reported confidence interval and tests follow the original pooled analysis and do not model this repeated-image structure.
 
 Accordingly, the reported confidence interval and significance tests should be interpreted in the context of the original pooled analysis, rather than as cluster-adjusted inference.
 
@@ -209,6 +209,6 @@ These limitations are documented to preserve transparency about the original exp
 
 The implementation in this repository is intended to provide traceability between the original research notebooks, the experimental procedures and the results reported in the associated manuscript.
 
-The repository preserves the historical experiment as executed. It does not claim that every implementation choice represents an optimal or fully isolated test-time adaptation protocol.
+The repository preserves the historical experiment as executed. This repo records the implemented protocol and its analysis.
 
 Subsequent methodological improvements should be documented and evaluated as distinct experimental configurations.
