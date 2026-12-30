@@ -1,9 +1,0 @@
-cff-version: 1.2.0
-message: "If you use this code, please cite the associated manuscript."
-title: "verification-guided-ovd"
-authors:
-  - family-names: "Dada"
-    given-names: "Victor Damilare"
-  - family-names: "Shukla"
-    given-names: "Shivang"
-repository-code: "https://github.com/deevictor1/verification-guided-ovd"
