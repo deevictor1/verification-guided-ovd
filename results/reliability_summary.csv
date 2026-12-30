@@ -1,0 +1,9 @@
+metric,value,correct,total
+verified_precision,0.658,736,1119
+rejected_precision,0.474,713,1505
+odds_ratio,2.14,,
+chi_square,87.108,,
+cohens_h,0.373,,
+auc_roc,0.626,,
+average_precision,0.690,,
+detections,2624,,
