@@ -1,0 +1,12 @@
+# Historical versions were not pinned. Record resolved versions for any rerun.
+torch
+torchvision
+transformers
+numpy
+Pillow
+pandas
+scipy
+scikit-learn
+pycocotools
+imagecorruptions
+tqdm
